@@ -1,0 +1,3 @@
+x = sin(v)*cos(u)
+y = sin(v)*sin(u)
+z = cos(v)
